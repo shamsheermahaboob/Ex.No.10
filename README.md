@@ -1,5 +1,4 @@
 
-```
 
 # Ex. No. 10 – Business Reports & Case Studies using Prompt Patterns
 
